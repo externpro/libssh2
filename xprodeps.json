@@ -1,7 +1,7 @@
 {
   "format_version": 1,
   "catalog": "externpro/libssh2",
-  "pins_sha256": "61c6ed1c1ff9af63f23fc0c2539387f9beee2adf0c90b0fd9e1d1bbe99793040",
+  "pins_sha256": "03da983494015b564059e71b6f9d2d04afb09a3aeab792d60926db9ed8758063",
   "aliases": {"BZip2": "bzip2", "Boost": "boost", "CURL": "curl", "Ceres": "ceres-solver", "EXPAT": "libexpat", "Eigen3": "eigen", "GEOS": "geos", "GLEW": "glew", "GTest": "googletest", "HDF5": "hdf5", "Jasper": "jasper", "LibSSH2": "libssh2", "Libssh2": "libssh2", "Lua": "lua", "OpenSSL": "openssl", "Patch": "patch", "Protobuf": "protobuf", "ZLIB": "zlib", "wx": "wxWidgets", "wxwidgets": "wxWidgets"},
   "nodes": {
     "libssh2": {"repo": "github.com/externpro/libssh2", "tag": "xpv1.9.0.5", "manifest_sha256": "a644e4c39f7441f3408a2406184e17722ef6e8c8b3b7f97c7e22cf6a12f234d2", "origin": "catalog", "desc": "client-side C library implementing SSH2 protocol", "license": "[BSD-3-Clause](http://www.libssh2.org/license.html 'BSD 3-Clause New or Revised License')", "web": "http://www.libssh2.org/", "upstream": "github.com/libssh2/libssh2", "xpdiff": "patch", "base": "libssh2-1.9.0"},
